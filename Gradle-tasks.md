@@ -1,0 +1,1 @@
+To send report to sonar: `clean build jacocoMerge sonar`
