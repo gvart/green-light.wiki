@@ -1,6 +1,6 @@
 |Actor|Story|Command|Description|
 |---|---|---|---|
-|Volunteer (Owner)|Create event|createEvent()|Create an event|
+|Volunteer (Owner)|Create event|[createEvent()](#createevent)|Create an event|
 |Volunteer (Owner)|Update event|updateEvent()|Update a personal event|
 |System|Notify about event updates|notifyEventUpdated()|Notify all assigned users of updated even that something changed |
 |Volunteer (Regular)|Search events by criteria|findAllEventsBy()|Fetch all events that match specified criteria|
@@ -17,4 +17,14 @@
 
 
 
+## createEvent()
+|<!-- -->|<!-- -->|
+|---|---|
+|Operation|`createEvent(user id, geo-location, start time, end time, list of requirements, minimal number of people,maximal number of people)`|
+|Returns|eventId|
+|Preconditions||
+|Post-conditions|Command|
+
 |||||
+
+# TBD
